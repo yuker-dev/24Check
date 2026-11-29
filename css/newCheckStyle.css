@@ -35,8 +35,8 @@ main {
 
 .checklist {
     margin-top: 50px;
-    width: 700px;
-    min-height: 450px;
+    min-width: 600px;
+    min-height: 200px;
     border: solid #92b9bd 3px;
     border-radius: 20%;
     background-color: #062f47;
@@ -107,4 +107,45 @@ button {
 .rightSide button:hover {
     background-color: #ffec00;
     color: #062f47;
+}
+
+.checkbox li {
+    list-style: none;
+    transition: color 0.2s ease;
+    margin: 10px;
+}
+
+.checkbox li:hover {
+    color: #ffec00
+}
+
+.checkBox {
+	appearance: none;
+	min-width: 15px;
+	height: 15px;
+	border-radius: 5px;
+	background-color: #92b9bd;
+	transition: background-color 0.2s ease-in-out;
+}
+
+.checkBox::before {
+	padding: 10px;
+}
+
+.checkBox:hover {
+	background-color: #ffec00;
+}
+
+.checkBox:checked {
+	background-color: #ffec00;
+}
+
+label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5em;
+}
+input[type="checkbox"] {
+  margin: 0;
+  margin-right: 5px;
 }
